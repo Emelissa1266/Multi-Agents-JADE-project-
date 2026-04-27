@@ -41,7 +41,7 @@ chmod +x run.sh
 
 ### Windows
 ```bat
-run.bat
+.\run.bat
 ```
 
 ### Manuellement (toutes plateformes)
